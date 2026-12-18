@@ -44,6 +44,11 @@
       "months": 0,
       "issued_at": 1797649066,
       "expires_at": 1797735466
+    },
+    "0f66bff7bce5f6752942ee06f959be5b7e67b4807bc677ad4e00654ce1fec77b": {
+      "months": 12,
+      "issued_at": 1797619492,
+      "expires_at": 1829155492
     }
   }
 }
