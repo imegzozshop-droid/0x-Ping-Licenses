@@ -1,1 +1,9 @@
-{"licenses":{}}
+{
+  "licenses": {
+    "c3b02969a9109f1fa6e9cdf9b2b7ca181b3c719e1c8035efe9e5fe071fcfcbf8": {
+      "months": 12,
+      "issued_at": 1797970051,
+      "expires_at": 1829506051
+    }
+  }
+}
