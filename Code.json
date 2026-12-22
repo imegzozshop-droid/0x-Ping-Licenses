@@ -5,7 +5,8 @@
       "issued_at": 1797970051,
       "expires_at": 1829506051,
       "hwid": "F878-F5DB-7A33-DDD5-7CEA-0E2C-5D40-8683",
-      "activated_at": 1797970057
+      "activated_at": 1797970057,
+      "sig": "0c7c02057a05e2da6cca004aa171333e2f7a338bd61969c2f3466a0a29c99c5d8091b0b9b0d7947d681f936017c32fe0abd737519cc6b95aeef02a8c38ecb107"
     }
   }
 }
