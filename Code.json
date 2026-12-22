@@ -3,7 +3,9 @@
     "c3b02969a9109f1fa6e9cdf9b2b7ca181b3c719e1c8035efe9e5fe071fcfcbf8": {
       "months": 12,
       "issued_at": 1797970051,
-      "expires_at": 1829506051
+      "expires_at": 1829506051,
+      "hwid": "F878-F5DB-7A33-DDD5-7CEA-0E2C-5D40-8683",
+      "activated_at": 1797970057
     }
   }
 }
