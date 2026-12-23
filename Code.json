@@ -20,7 +20,9 @@
       "months": 12,
       "issued_at": 1798078137,
       "expires_at": 1829614137,
-      "sig": "51f4b57c865dcb6beb5fa0be3e852ad8611ae8ed77b8b01ecc9be007bc28723e3c2ec277391b2246f03921beec7a33950350cec119892aea9577a0ef02650702"
+      "sig": "51f4b57c865dcb6beb5fa0be3e852ad8611ae8ed77b8b01ecc9be007bc28723e3c2ec277391b2246f03921beec7a33950350cec119892aea9577a0ef02650702",
+      "hwid": "4219-729D-8291-28CE-D481-925C-ADAD-6CB3",
+      "activated_at": 1798078144
     }
   }
 }
