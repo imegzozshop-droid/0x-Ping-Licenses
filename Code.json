@@ -7,6 +7,12 @@
       "hwid": "F878-F5DB-7A33-DDD5-7CEA-0E2C-5D40-8683",
       "activated_at": 1797970057,
       "sig": "0c7c02057a05e2da6cca004aa171333e2f7a338bd61969c2f3466a0a29c99c5d8091b0b9b0d7947d681f936017c32fe0abd737519cc6b95aeef02a8c38ecb107"
+    },
+    "c1b7995962d6da3e61a009c5734db4b8e752821048b1a24ae1732b4e96918edf": {
+      "months": 0,
+      "issued_at": 1798026394,
+      "expires_at": 1798112794,
+      "sig": "9b71809f36f317ada9e1d82f317a639a3f5f33ed5b656f7a3c4ad442a96c82ca9d8f7d08f542222425ee176dca1e4dc8cda275363940578e4a6e6c4e64cdac06"
     }
   }
 }
