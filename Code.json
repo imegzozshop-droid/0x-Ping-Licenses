@@ -23,6 +23,12 @@
       "sig": "51f4b57c865dcb6beb5fa0be3e852ad8611ae8ed77b8b01ecc9be007bc28723e3c2ec277391b2246f03921beec7a33950350cec119892aea9577a0ef02650702",
       "hwid": "4219-729D-8291-28CE-D481-925C-ADAD-6CB3",
       "activated_at": 1798078144
+    },
+    "ae5a8c727f1ab5b1a8320cda353a4a36d69b8f2a4d3ba3d428649cc7c4b57a99": {
+      "months": 12,
+      "issued_at": 1798137170,
+      "expires_at": 1829673170,
+      "sig": "9c2ef35b34e6be669b6ac34a761c4f8af9983f210526843f07687ff74c73b07b8e542b4de197789e07e58248fce15bc790590222da118cb69494b56c8446f503"
     }
   }
 }
